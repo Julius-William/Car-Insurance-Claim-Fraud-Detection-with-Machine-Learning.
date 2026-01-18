@@ -1,0 +1,21 @@
+Jelaskan latar belakang adanya bagging dan cara kerja bagging !
+    Bagging adalah salah satu bagian dari ensemble learning. Bagging bertujuan untuk membuat sebuah model menjadi leboh stabil. 
+    Cara kerja bagging sebagai berikut. Pertama dilakukan modeling beberapa kali dengan data yang sama tapi subset yang berbeda. 
+    Tujuan dari ini adalah untuk membuat model lebihi konsisten. Biasanya jumlah model yang dilatih adalah ganjil karena dari 
+    setiap hasil modeling pada akhirnya akan dilakukan voting. Sebagai contoh Random Forest adalah salah satu model bagging yang 
+    paling terkenal. Random forest menghasilkan hasil klasifikasi yang berbeda dan kalsifikasi paling banyak akan dipilih. Dengan ini, 
+    model akan lebih konsiten karena system voting.
+
+
+
+Jelaskan perbedaan cara kerja algoritma Random Forest dengan algoritma boosting yang Anda pilih !
+    Disini saya menggunakan algoritma boosting XGBoost yang bekerja dengan melakukan modelin secara berurutan untuk memperbaiki 
+    kesalahan sebelumnya. Jadi perbedaan utama Random Forest dan XGBoost adalah, Random forest melakukan banyak pemodelan bersamaan 
+    dan melakukan voting tapi XGBoost melakukan banyak pemodelan satu persatu untuk memperbaiki model.
+
+
+Jelaskan apa yang dimaksud dengan Cross Validation !
+    Cross Validation adalah salah satu teknik yang digunakan untuk evaluasi/ membandingkan model-model. Cara kerja cross validation 
+    adalah membagi data train menjadi n bagian dan (n-1)/n menjadi data train dan 1/n menjadi data validation. data trainnya digunakan 
+    untuk latih data dan data validation digunakan untuk periksa apakah model bagus. Dan ini dilakukan n kali dengan data train/validation 
+    berbeda-beda. Dan pada akhirnya diambil nilai rata-ratanya.
